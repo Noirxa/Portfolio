@@ -88,7 +88,7 @@ const Contact = () => {
                     className="mt-4"
                 >
                     <Motion.a
-                        href="/Aya_Zaid_CV.pdf"
+                        href="/Aya_Zaid_CV_internship.pdf"
                         download
                         whileHover={{
                             scale: 1.05,

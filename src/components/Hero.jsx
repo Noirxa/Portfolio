@@ -38,10 +38,10 @@ const Hero = ({ variants }) => {
                     </div>
 
                     <Motion.a
-                        href="/Aya_Zaid_CV.pdf"
+                        href="/Aya_Zaid_CV_Internship.pdf"
                         target="_blank"
                         rel="noopener noreferrer"
-                        download="Aya_Zaid_CV.pdf"
+                        download="Aya_Zaid_CV_Internship.pdf"
                         whileHover={{ scale: 1.05, boxShadow: "0px 0px 20px rgba(219, 39, 119, 0.4)" }}
                         whileTap={{ scale: 0.95 }}
                         className="px-8 py-3 bg-pink-600 hover:bg-pink-500 text-white font-bold rounded-full transition-all shadow-lg shadow-pink-500/20 uppercase tracking-widest text-xs"
