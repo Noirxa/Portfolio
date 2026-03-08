@@ -66,8 +66,7 @@ const About = () => {
 
                         <h4 className="text-pink-400 font-mono text-xs uppercase mb-4 tracking-widest font-bold">The Edge</h4>
                         <p className="text-slate-200 text-lg italic leading-relaxed">
-                            I have already hit the ground running in global environments. From managing contracts in Paris to leading teams in high-pressure retail, I know the professional drill.
-                        </p>
+                            With experience navigating global markets, I transition seamlessly into high-pressure roles. Whether managing international contracts in Paris or directing retail teams, I bring a disciplined, adaptable approach to every project.                        </p>
                     </motion.div>
 
                     <div className="grid grid-cols-2 gap-8 border-t border-white/10 pt-10">
